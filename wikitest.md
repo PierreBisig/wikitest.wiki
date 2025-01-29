@@ -10,7 +10,6 @@ https://gist.github.com/PierreBisig/5e2ce097f8522f98844ce1de6d087624
 
 Hier ist das Bild aus meinem Gist:
 
-https://i.imgur.com/C1JLuqy.jpeg
-
+<img src="https://i.imgur.com/C1JLuqy.jpeg" alt="CrackyHulk" width="400">
 Bildbeschreibung: 
 Es ist ein Wasserbrunnen auf dem Bild zu sehen
